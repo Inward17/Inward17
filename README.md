@@ -89,26 +89,26 @@
 
 <details open>
 <summary><b>Stats, streak and top languages</b></summary>
+<br>
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Inward17&show_icons=true&theme=dark&hide_border=true">
-  <img alt="GitHub stats for Inward17" src="https://github-readme-stats.vercel.app/api?username=Inward17&show_icons=true&theme=default&hide_border=true">
+  <img height="170" alt="GitHub stats for Inward17" src="https://github-readme-stats.vercel.app/api?username=Inward17&show_icons=true&theme=default&hide_border=true">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Inward17&layout=compact&theme=dark&hide_border=true">
-  <img alt="Top languages for Inward17" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Inward17&layout=compact&theme=default&hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Inward17&layout=compact&langs_count=6&card_width=360&theme=dark&hide_border=true">
+  <img height="170" alt="Top languages for Inward17" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Inward17&layout=compact&langs_count=6&card_width=360&theme=default&hide_border=true">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://nirzak-streak-stats.vercel.app/?user=Inward17&theme=dark&hide_border=true">
-  <img alt="Contribution streak for Inward17" src="https://nirzak-streak-stats.vercel.app/?user=Inward17&theme=default&hide_border=true">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Inward17&theme=dark&hide_border=true">
+  <img height="170" alt="Contribution streak for Inward17" src="https://streak-stats.demolab.com/?user=Inward17&theme=default&hide_border=true">
 </picture>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-contributor-stats.vercel.app/api?username=Inward17&limit=5&theme=dark&combine_all_yearly_contributions=true">
-  <img alt="Top contributed repositories for Inward17" src="https://github-contributor-stats.vercel.app/api?username=Inward17&limit=5&theme=default&combine_all_yearly_contributions=true">
+  <img height="170" alt="Top contributed repositories for Inward17" src="https://github-contributor-stats.vercel.app/api?username=Inward17&limit=5&theme=default&combine_all_yearly_contributions=true">
 </picture>
 
 </div>
